@@ -48,7 +48,8 @@ academic-paper-cn/
 ├── SKILL.md                  # 主工作流程定义（符合 Agent Skills 规范）
 ├── package.json              # 项目元数据与脚本（声明 Node >=18.0.0 与 engines）
 ├── package-lock.json         # 依赖确定性锁定文件
-├── LICENSE                   # 开源许可协议（MIT）及第三方开源项目权利声明
+├── LICENSE                   # 开源许可协议（MIT）
+├── NOTICE                    # 第三方开源项目权利声明与致谢
 ├── README.md                 # 项目文档与使用说明
 ├── scripts/
 │   ├── build_paper_pdf.js    # Markdown 转 PDF 编译脚本（语法防暴雷、超宽公式检测）
@@ -198,4 +199,4 @@ node scripts/build_paper_pdf.js my_paper.md my_paper.pdf --auto-shrink
 * **[lishix520/academic-paper-skills](https://github.com/lishix520/academic-paper-skills)** (MIT License) — 借鉴其多阶段学术写作组织模式
 * **[WenyuChiou/academic-writing-skills](https://github.com/WenyuChiou/academic-writing-skills)** (MIT License) — 借鉴其学术规范与审阅流程
 
-**开发者声明**：本项目由机械工程专业开发者主导完成需求架构设计、工程力学逻辑梳理、测试算例构建及排版实测验证；代码与工具编写过程中合理借助了 AI 辅助工具完成部分脚本原型与语法排查。所有第三方开源项目权利均归原作者所有，完整版权声明与许可文本请参阅 [LICENSE](LICENSE)。
+**开发者声明**：本项目由机械工程专业开发者主导完成需求架构设计、工程力学逻辑梳理、测试算例构建及排版实测验证；代码与工具编写过程中合理借助了 AI 辅助工具完成部分脚本原型与语法排查。所有第三方开源项目权利均归原作者所有，完整版权声明与许可文本请参阅 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
