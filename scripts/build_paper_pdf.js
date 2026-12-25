@@ -16,6 +16,7 @@
 const fs = require('fs');
 const path = require('path');
 const os = require('os');
+const { pathToFileURL } = require('url');
 const { execSync } = require('child_process');
 
 const rawArgs = process.argv.slice(2);
@@ -476,7 +477,9 @@ const tempUserDataDir = path.join(tempDir, `edge_profile_${Date.now()}_${Math.ra
 
 fs.writeFileSync(tempHtmlPath, fullHtml, 'utf8');
 
-const printCmd = `"${browserExe}" --headless=new --disable-gpu --user-data-dir="${tempUserDataDir}" --no-pdf-header-footer --print-to-pdf="${outputPdfPath}" "file:///${tempHtmlPath.replace(/\\/g, '/')}"`;
+const fileUrl = pathToFileURL(tempHtmlPath).href;
+const sandboxFlag = process.platform === 'linux' && process.env.CI ? '--no-sandbox ' : '';
+const printCmd = `"${browserExe}" --headless=new ${sandboxFlag}--disable-gpu --user-data-dir="${tempUserDataDir}" --no-pdf-header-footer --print-to-pdf="${outputPdfPath}" "${fileUrl}"`;
 
 try {
   console.log(`Compiling academic PDF using: ${path.basename(browserExe)} ...`);

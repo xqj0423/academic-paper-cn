@@ -8,6 +8,8 @@
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D18.0.0-green.svg)](https://nodejs.org)
 [![KaTeX](https://img.shields.io/badge/KaTeX-Math%20Engine-purple.svg)](https://katex.org)
 
+**English summary.** An AI Agent Skill for drafting, verifying, and compiling Chinese engineering papers from Markdown into TeX-free vector PDFs using offline KaTeX math rendering and headless Chromium/Edge, paired with a structured engineering verification checklist.
+
 ---
 
 ## 💡 项目背景与定位
